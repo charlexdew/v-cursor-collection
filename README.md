@@ -4,7 +4,7 @@ Original V-shaped cursor artwork by **charlexdew**, released under the MIT licen
 
 **[Website](https://charlexdew.github.io/v-cursor-collection/)** · **[Español](https://charlexdew.github.io/v-cursor-collection/?lang=es)**
 
-Eight colors × three finishes = 24 downloadable KDE cursor themes. This repository contains the static showcase, original SVG preview frames, and the prebuilt single-theme 1.0.0 archives. Full theme artwork and MIT license are inside each archive; the original generator/build workspace is not included in this website repository.
+Eight colors × three finishes plus **NAVI V Glass** (red and gold) = 25 downloadable KDE cursor themes. Rebuild NAVI with `python build_navi.py` and refresh previews with `python build_preview_bounds.py` (Pillow and rsvg-convert required). This repository contains the static showcase, original SVG preview frames, and the prebuilt single-theme 1.0.0 archives. Full theme artwork and MIT license are inside each archive; the original generator/build workspace is not included in this website repository.
 
 ## Languages
 
@@ -28,7 +28,7 @@ canvas size, tilt, paths, downloads, and pointer hotspots are unchanged. The
 hover cursor still uses its original tip hotspot, not the preview translation.
 
 `preview-bounds.json` contains one rendered-alpha envelope per state, unioned
-across every animation frame and all 24 themes. Translation stays fixed during
+across every animation frame and all 25 themes. Translation stays fixed during
 animation and color/finish switching; the full envelope fits without clipping.
 Bounds include all nonzero alpha at 4× raster resolution, including strokes and
 antialiasing. Intentionally invisible edge-on flip frames add no bounds.
@@ -60,6 +60,6 @@ Website playback uses the actual source SVG frames and metadata delays. It is no
 
 ## Español
 
-Colección de cursores originales en forma de V: ocho colores y tres acabados. Usa el selector **Español** de la web para ver los controles, las instrucciones de instalación y los avisos de compatibilidad traducidos. Los nombres de los archivos no cambian. Las animaciones que mantienen el fotograma final son experimentales; consulta el aviso de la web antes de instalar.
+Colección de cursores originales en forma de V: ocho colores y tres acabados, más NAVI en rojo y dorado (solo cristal). Usa el selector **Español** de la web para ver los controles, las instrucciones de instalación y los avisos de compatibilidad traducidos. Los nombres de los archivos no cambian. Las animaciones que mantienen el fotograma final son experimentales; consulta el aviso de la web antes de instalar.
 
 MIT © charlexdew. See [LICENSE](LICENSE).

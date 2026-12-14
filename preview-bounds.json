@@ -1,8 +1,8 @@
 {
   "method": "rendered-alpha-union",
   "render_scale": 4,
-  "source_sha256": "35593cdafb89f1986316bd080b4c02755b9489b3e8d0339a3bdaccdf4fbe0dbc",
-  "frames": 5400,
+  "source_sha256": "d7303acee181c269a21a94c188fee2991d59293ff9a0e652d2b142aca3e35a63",
+  "frames": 5625,
   "states": {
     "default": [
       5.0,

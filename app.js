@@ -43,6 +43,7 @@ function render(){
  });
  document.querySelectorAll('.finish').forEach(b=>{
   b.setAttribute('aria-pressed',String(b.dataset.finish===finish));
+  b.disabled=!data.themes[`${color}V${b.dataset.finish}`];
   b.textContent=t().finishes[b.dataset.finish];
  });
  $('states').replaceChildren();
@@ -94,7 +95,7 @@ Promise.all(['data.json','preview-bounds.json'].map(url=>fetch(url).then(r=>{
  for(const c of d.colors){
   const b=document.createElement('button');b.type='button';b.className='color';
   b.dataset.color=c.id;b.style.setProperty('--swatch',c.hex);
-  b.onclick=()=>{color=c.id;render();};$('colors').append(b);
+  b.onclick=()=>{color=c.id;if(!data.themes[theme()])finish='Glass';render();};$('colors').append(b);
  }
  for(const f of d.finishes){
   const b=document.createElement('button');b.type='button';b.className='finish';b.dataset.finish=f;
